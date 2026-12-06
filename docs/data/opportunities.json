@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 06:41",
+ "updated": "2026-12-06 20:06",
  "items": [
   {
    "id": "cf-2291",
@@ -53,6 +53,25 @@
    "reward": "Rating / rank",
    "cost": "Free",
    "link": "https://codeforces.com/contests/2295",
+   "verification": "Verified (official API)",
+   "source": "codeforces",
+   "expired": false,
+   "last_verified": "2026-12-06"
+  },
+  {
+   "id": "cf-2296",
+   "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "category": "Competition",
+   "organizer": "Codeforces",
+   "domain": "Competitive Programming",
+   "first_year_eligible": "Yes",
+   "mode": "Online",
+   "location": "Online",
+   "deadline": "2026-12-13T13:35",
+   "start_date": "2026-12-13T13:35",
+   "reward": "Rating / rank",
+   "cost": "Free",
+   "link": "https://codeforces.com/contests/2296",
    "verification": "Verified (official API)",
    "source": "codeforces",
    "expired": false,
