@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 13:50",
+ "updated": "2026-12-11 09:00",
  "items": [
   {
    "id": "cf-2295",
@@ -18,7 +18,7 @@
    "verification": "Verified (official API)",
    "source": "codeforces",
    "expired": false,
-   "last_verified": "2026-12-10"
+   "last_verified": "2026-12-11"
   },
   {
    "id": "cf-2296",
@@ -37,7 +37,7 @@
    "verification": "Verified (official API)",
    "source": "codeforces",
    "expired": false,
-   "last_verified": "2026-12-10"
+   "last_verified": "2026-12-11"
   },
   {
    "id": "cf-2293",
@@ -56,7 +56,7 @@
    "verification": "Verified (official API)",
    "source": "codeforces",
    "expired": false,
-   "last_verified": "2026-12-10"
+   "last_verified": "2026-12-11"
   },
   {
    "id": "cf-2297",
@@ -75,7 +75,7 @@
    "verification": "Verified (official API)",
    "source": "codeforces",
    "expired": false,
-   "last_verified": "2026-12-10"
+   "last_verified": "2026-12-11"
   }
  ]
 }
